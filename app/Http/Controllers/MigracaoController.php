@@ -20,6 +20,8 @@ class MigracaoController extends Controller{
 
 
   public function __construct(){
+    die('ACESSO NEGADO');
+    
     \Config::set("database.connections.cofrs_old", [
       "driver" => "mysql",
       /*
